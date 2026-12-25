@@ -46,6 +46,11 @@
 .contact-methods strong,.contact-methods small{display:block}
 .contact-methods small{color:var(--sub);font-size:12px;overflow-wrap:anywhere}
 .contact-brief{display:block;margin-top:10px;border-top:1px solid var(--line);padding-top:9px;font-size:12px;text-underline-offset:3px}
+.style-count{display:inline-block;margin-left:4px;color:var(--ink);font-size:11px;font-weight:700}
+.style-card h3{font-size:clamp(1.35rem,2vw,1.9rem)}
+.style-card .photo img{aspect-ratio:1.43}
+.style-card p strong{color:var(--ink);letter-spacing:.07em}
+#all-styles .grid,#styles .grid{row-gap:32px}
 @media(max-width:730px){
  .use-grid,.product-checks{grid-template-columns:1fr}
  .use-grid{gap:8px}

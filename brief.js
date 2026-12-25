@@ -5,6 +5,7 @@ const status = document.querySelector("#brief-status");
 const build = document.querySelector("#build-brief");
 const copy = document.querySelector("#copy-brief");
 const download = document.querySelector("#download-brief");
+const email = document.querySelector("#email-brief");
 
 const requestedProduct = new URLSearchParams(window.location.search).get("product");
 if ([...product.options].some((option) => option.value === requestedProduct)) {
@@ -29,6 +30,7 @@ function generateBrief() {
   ].join("\n");
   copy.disabled = false;
   download.disabled = false;
+  email.disabled = false;
   status.textContent = "Brief ready.";
 }
 
@@ -41,6 +43,7 @@ form.addEventListener("input", () => {
   if (!output.value) return;
   copy.disabled = true;
   download.disabled = true;
+  email.disabled = true;
   status.textContent = "Generate again to include your changes.";
 });
 
@@ -64,4 +67,10 @@ download.addEventListener("click", () => {
   link.click();
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   status.textContent = "Download started.";
+});
+
+email.addEventListener("click", () => {
+  const subject = encodeURIComponent("EVOLTI Silk inquiry: " + product.selectedOptions[0].text);
+  const body = encodeURIComponent(output.value.replace(/\n/g, "\r\n"));
+  window.location.href = "mailto:" + email.dataset.email + "?subject=" + subject + "&body=" + body;
 });
