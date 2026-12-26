@@ -35,6 +35,9 @@
 .article .related-links .button{margin-top:0}
 .article .legal-name{font-size:14px;font-weight:700;color:var(--ink)}
 .hero-slide{position:absolute;inset:0}
+.hero-image,.card .photo,.product .shot{background:#f2eee6}
+.hero-slide img,.card .photo img,.product .shot img{object-fit:contain}
+.product .shot figcaption{padding:0 10px 10px}
 .hero-slide:focus-visible{outline-offset:-5px}
 .hero-controls{position:absolute;z-index:1;left:14px;bottom:14px;display:flex;align-items:center;gap:4px;padding:2px 5px;background:var(--paper);border:1px solid var(--line);border-radius:4px}
 .hero-controls[hidden]{display:none}
