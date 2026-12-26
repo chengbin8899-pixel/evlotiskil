@@ -34,21 +34,20 @@
 .article .related-links{margin-top:24px}
 .article .related-links .button{margin-top:0}
 .article .legal-name{font-size:14px;font-weight:700;color:var(--ink)}
-.floating-contact{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:5}
-.floating-contact summary{display:flex;align-items:center;gap:9px;min-height:46px;padding:9px 14px;background:var(--ink);color:white;border:1px solid white;border-radius:24px;font-size:13px;font-weight:700;cursor:pointer;list-style:none;box-shadow:0 4px 18px #142b3b2d}
-.floating-contact summary::-webkit-details-marker{display:none}
-.floating-contact summary:hover{background:#304a5b}
-.contact-toggle::before{content:"+";font-size:17px;line-height:1}
-.floating-contact[open] .contact-toggle::before{content:"−"}
-.contact-panel{position:absolute;bottom:calc(100% + 10px);right:0;width:min(290px,calc(100vw - 32px));max-height:calc(100dvh - 86px);overflow:auto;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:15px;box-shadow:0 8px 32px #142b3b25}
-.contact-panel>p{font-family:var(--serif);font-size:21px;line-height:1.2;margin-bottom:12px}
-.contact-methods{display:grid;gap:5px}
-.contact-methods a{display:flex;gap:10px;align-items:center;text-decoration:none;font-size:13px;padding:6px;border-radius:5px}
-.contact-methods a:hover{background:#f0ebe1}
-.contact-icon{display:grid;place-items:center;flex:0 0 32px;height:32px;background:#eae3d7;border-radius:100%;font-size:15px}
-.contact-methods strong,.contact-methods small{display:block}
-.contact-methods small{color:var(--sub);font-size:12px;overflow-wrap:anywhere}
-.contact-brief{display:block;margin-top:10px;border-top:1px solid var(--line);padding-top:9px;font-size:12px;text-underline-offset:3px}
+.hero-slide{position:absolute;inset:0}
+.hero-slide:focus-visible{outline-offset:-5px}
+.hero-controls{position:absolute;z-index:1;left:14px;bottom:14px;display:flex;align-items:center;gap:4px;padding:2px 5px;background:var(--paper);border:1px solid var(--line);border-radius:4px}
+.hero-controls[hidden]{display:none}
+.hero-controls button{min-width:30px;min-height:32px;background:none;color:var(--ink);border:0;cursor:pointer}
+.hero-controls .hero-pause{font:700 11px var(--sans);min-width:40px}
+.hero-controls [data-slide]::before{content:"";display:inline-block;width:8px;height:8px;border:1px solid var(--ink);border-radius:50%}
+.hero-controls [aria-current]::before{background:var(--ink)}
+.contact-rail{position:fixed;right:max(12px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);z-index:5;display:grid;overflow:hidden;background:var(--white);border:1px solid var(--line);border-radius:8px;box-shadow:0 5px 24px #142b3b28}
+.contact-rail a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:68px;min-height:53px;padding:5px 2px;color:var(--ink);font-size:10px;font-weight:700;text-decoration:none}
+.contact-rail a+a{border-top:1px solid var(--line)}
+.contact-rail a:first-child{background:var(--ink);color:white}
+.contact-rail a:hover,.contact-rail a:focus-visible{background:#e3dac8;color:var(--ink);outline-offset:-3px}
+.contact-rail svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .style-count{display:inline-block;margin-left:4px;color:var(--ink);font-size:11px;font-weight:700}
 .style-card h3{font-size:clamp(1.35rem,2vw,1.9rem)}
 .style-card .photo img{aspect-ratio:1.43}
@@ -59,6 +58,9 @@
  .use-grid{gap:8px}
  .use-grid article{padding:14px}
  .option-table th,.option-table td{padding:8px 5px;font-size:12px;overflow-wrap:anywhere}
- .footer{padding-bottom:77px}
- .floating-contact{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom))}
+ .footer{padding-bottom:70px}
+ .contact-rail{top:auto;transform:none;bottom:max(6px,env(safe-area-inset-bottom));right:max(6px,env(safe-area-inset-right));display:flex}
+ .contact-rail a{width:50px;min-height:43px;font-size:9px}
+ .contact-rail a+a{border-top:0;border-left:1px solid var(--line)}
+ .contact-rail svg{width:16px;height:16px}
 }
