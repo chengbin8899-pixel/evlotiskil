@@ -83,3 +83,22 @@
 .next-post{border-top:1px solid var(--line);padding-top:24px;margin-top:46px}
 @media(max-width:950px){.nav{gap:10px}.nav-links{font-size:12px;gap:10px}.nav>.button{padding-inline:10px;gap:5px}}
 @media(max-width:810px){.nav{grid-template-columns:1fr auto;padding-block:12px}.nav-links{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:6px;font-size:clamp(10px,3vw,13px)}.nav>.button{grid-column:2;grid-row:1}.journal{grid-template-columns:1fr;gap:32px}}
+
+#ev-world{font:600 14px/1.5 Arial,sans-serif;color:#123447;background:#f5f3ee;position:relative;z-index:9999;display:flex;justify-content:flex-end;padding:0 5%;border-bottom:1px solid #deded8}
+#ev-world summary{display:flex;align-items:center;gap:8px;padding:7px 4px;cursor:pointer;list-style:none}
+#ev-world details>div{position:absolute;right:4%;top:100%;width:min(356px,92vw);max-height:70vh;overflow:auto;background:white;box-shadow:0 12px 34px #10293730;border-radius:10px;display:grid;grid-template-columns:1fr 1fr;padding:6px;box-sizing:border-box}
+#ev-world a{font:500 14px/1.4 Arial,sans-serif;color:#123447;padding:13px 9px;text-decoration:none;text-transform:none;letter-spacing:normal;overflow-wrap:anywhere}
+#ev-world a:hover,#ev-world a[aria-current]{background:#e6f4fa;color:#00496b;border-radius:6px}
+#ev-world summary::-webkit-details-marker{display:none}
+#ev-world summary:focus-visible,#ev-world a:focus-visible{outline:2px solid #07516a;outline-offset:-2px}
+#ev-world details:not([open])>div{display:none}
+html:not([lang=en]) body{overflow-wrap:anywhere}
+html:not([lang=en]) .nav{grid-template-columns:auto 1fr auto}
+html:not([lang=en]) .nav-links{gap:8px 16px}
+html:not([lang=en]) .hero h1{font-size:clamp(2.1rem,4.2vw,4.5rem)}
+html:not([lang=en]) .contact-rail a{font-size:10px;text-align:center}
+html[dir=rtl] .hero-content{padding-inline:6vw 3vw}
+html[dir=rtl] .wordmark,html[dir=rtl] .footer-email{direction:ltr}
+html[dir=rtl] .contact-rail{right:auto;left:4px}
+@media(max-width:810px){html:not([lang=en]) .nav{grid-template-columns:1fr auto}html:not([lang=en]) .nav-links{justify-content:center;gap:6px 12px}.nav>.button{max-width:46vw}}
+@media(max-width:730px){html:not([lang=en]) .contact-rail a{width:min(23vw,82px);font-size:9px}}
