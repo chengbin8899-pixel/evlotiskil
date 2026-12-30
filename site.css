@@ -6,9 +6,8 @@
 @media(max-width:1050px){.shell{width:calc(100% - 64px)}.hero-content{padding-left:32px}.grid{gap:17px}}@media(max-width:730px){.shell{width:calc(100% - 36px)}.topline{font-size:9px}.nav{grid-template-columns:1fr auto;gap:10px;min-height:0;padding-block:13px 10px}.nav-links{grid-column:1/-1;grid-row:2;border-top:1px solid var(--line);padding-top:8px;justify-content:flex-start;gap:19px}.nav>.button{grid-column:2;grid-row:1;min-height:39px;padding:7px 11px;gap:8px}.wordmark b{font-size:24px}.hero{grid-template-columns:1fr;min-height:0}.hero-content{padding:37px 18px 32px}.hero h1{margin:13px 0 15px}.hero-actions{margin-top:20px}.hero-image{min-height:0;aspect-ratio:1.34}.section{padding-block:42px 52px}.section-head{display:block;margin-bottom:20px}.section-head>p{margin-top:12px}.grid{grid-template-columns:1fr;gap:26px}.card img{aspect-ratio:1.45}.card figcaption{padding:12px 0 8px}.band .shell{display:block}.band .button{margin-top:20px}.band{padding-block:37px}.guide-grid,.product,.brief-layout{grid-template-columns:1fr;gap:24px}.footer-main{grid-template-columns:1fr 1fr}.footer-main>div:first-child{grid-column:1/-1}.inner{padding-block:28px 53px}.crumbs{margin-bottom:22px}.product .shot img{aspect-ratio:1.35}.brief-preview{padding:17px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 .card img,.product .shot img{height:auto}
-.wordmark::before{content:"";display:block;width:162px;aspect-ratio:1232/232;background:url("evolti.svg") left center/contain no-repeat}
-.wordmark b{display:none}
-@media(max-width:730px){.wordmark::before{width:140px}}
+.wordmark img{display:block;width:clamp(148px,15vw,190px);height:auto;object-fit:contain}
+@media(max-width:730px){.wordmark img{width:min(42vw,158px)}}
 
 .footer-email{display:inline-block;margin-top:6px;color:var(--sub);font-size:13px;text-underline-offset:3px}
 .product-extra{margin-top:clamp(32px,5.2vw,68px);padding-top:clamp(24px,3vw,38px);border-top:1px solid var(--line)}
@@ -108,3 +107,4 @@ html[dir=rtl] .contact-rail{right:auto;left:4px}
 .nav-links{gap:8px clamp(10px,1.65vw,24px)}
 @media(min-width:811px){.nav{grid-template-columns:auto 1fr auto}}
 @media(max-width:810px){.nav-links{justify-content:center;gap:7px 12px}}
+@media(max-width:410px){html[lang=en] .nav-links{font-size:10px;gap:5px 8px}html[lang=en] .nav-links a{padding-block:5px}}

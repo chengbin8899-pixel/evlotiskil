@@ -30,7 +30,7 @@ function generateBrief() {
   const market = document.querySelector("#market").value.trim();
   const notes = document.querySelector("#requirements").value.trim();
   output.value = [
-    "EVOLTI Silk | Project brief",
+    "Yantivelle Silk | Project brief",
     "",
     "Product: " + product.selectedOptions[0].text,
     "Estimated quantity: " + (quantity || "To be confirmed"),
@@ -77,14 +77,14 @@ download.addEventListener("click", () => {
   const url = URL.createObjectURL(file);
   const link = document.createElement("a");
   link.href = url;
-  link.download = "EVOLTI-silk-project-brief.txt";
+  link.download = "Yantivelle-Silk-project-brief.txt";
   link.click();
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   status.textContent = "Download started.";
 });
 
 email.addEventListener("click", () => {
-  const subject = encodeURIComponent("EVOLTI Silk inquiry: " + product.selectedOptions[0].text);
+  const subject = encodeURIComponent("Yantivelle Silk inquiry: " + product.selectedOptions[0].text);
   const body = encodeURIComponent(output.value.replace(/\n/g, "\r\n"));
   window.location.href = "mailto:" + email.dataset.email + "?subject=" + subject + "&body=" + body;
 });
