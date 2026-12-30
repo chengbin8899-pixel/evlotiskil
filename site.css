@@ -102,3 +102,9 @@ html[dir=rtl] .wordmark,html[dir=rtl] .footer-email{direction:ltr}
 html[dir=rtl] .contact-rail{right:auto;left:4px}
 @media(max-width:810px){html:not([lang=en]) .nav{grid-template-columns:1fr auto}html:not([lang=en]) .nav-links{justify-content:center;gap:6px 12px}.nav>.button{max-width:46vw}}
 @media(max-width:730px){html:not([lang=en]) .contact-rail a{width:min(23vw,82px);font-size:9px}}
+#fabric-fields:not([hidden]){display:grid;gap:12px;padding:16px;background:#f1ece3}
+#unit{margin-top:-12px;font-size:12px;color:var(--sub)}
+#collection .grid+.grid{margin-top:32px}
+.nav-links{gap:8px clamp(10px,1.65vw,24px)}
+@media(min-width:811px){.nav{grid-template-columns:auto 1fr auto}}
+@media(max-width:810px){.nav-links{justify-content:center;gap:7px 12px}}

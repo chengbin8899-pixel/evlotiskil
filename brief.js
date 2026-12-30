@@ -11,6 +11,17 @@ const requestedProduct = new URLSearchParams(window.location.search).get("produc
 if ([...product.options].some((option) => option.value === requestedProduct)) {
   product.value = requestedProduct;
 }
+const field = id => document.getElementById(id);
+const fabricFields = field('fabric-fields');
+function setUnits(){
+ const mm = product.selectedOptions[0].dataset.weight;
+ fabricFields.hidden = !mm;
+ field('unit').textContent = mm ? 'Metres' : 'Pieces';
+ field('weight').value = mm || '';
+ fabricFields.querySelectorAll('input,select').forEach(el => el.disabled = !mm);
+}
+product.addEventListener('change',setUnits);
+setUnits();
 build.disabled = false;
 
 function generateBrief() {
@@ -23,6 +34,9 @@ function generateBrief() {
     "",
     "Product: " + product.selectedOptions[0].text,
     "Estimated quantity: " + (quantity || "To be confirmed"),
+    "Unit: " + field('unit').textContent,
+    ...(fabricFields.hidden ? [] : ['weight','width','finish','shade','sample'].map((id,i) =>
+      ['Momme','Usable width (cm)','Finish','Colour split','Sample'][i]+': '+(field(id).value||'To discuss'))),
     "Destination market: " + (market || "To be confirmed"),
     "",
     "Project requirements:",

@@ -31,6 +31,12 @@ ja:'製品一覧|OEM|購入ガイド|ブログ|会社概要|見積依頼|ホー�
 ko:'제품 목록|자체 브랜드|구매 가이드|블로그|회사 소개|견적 문의|홈|실크 스카프|실크 수면 안대|실크 숄|맞춤 실크 액세서리|귀사 브랜드를 위해.|제품 보기|샘플 또는 견적 요청|견적|이메일|전화|문의서 작성|제품|제품 선택|예상 수량|목표 시장|요구 사항|문의서 생성|문의 내용|복사|.txt 다운로드|이메일 보내기|자체 브랜드 및 도매|실크 액세서리|모델 코드|참고 크기|원단 협의|제작 방식|맞춤 사양|사진 출처|참고 사진',
 ar:'المجموعة|علامة خاصة|أدلة الشراء|المدونة|من نحن|إنشاء طلب|الرئيسية|أوشحة حريرية|قناع نوم حريري|شال حريري|إكسسوارات حريرية مخصصة|لعلامتك التجارية.|استكشف المجموعة|اطلب عينة أو عرض سعر|عرض سعر|البريد|اتصال|إعداد طلب مشروع|المنتج|اختر منتجًا|الكمية المتوقعة|السوق المستهدف|المتطلبات|إنشاء الطلب|طلبك|نسخ النص|تنزيل .txt|إرسال بالبريد|علامة خاصة وبيع بالجملة|إكسسوارات حريرية|رمز الطراز|المقاس المرجعي|اختيار القماش|طريقة التصنيع|التخصيص|مصدر الصورة|صور مرجعية'
 };
+const fabricNames=['Silk Fabrics','Seidenstoffe','Tejidos de seda','Tecidos de seda','Tissus en soie','Tessuti di seta','Țesături de mătase','İpek kumaşlar','Zijden stoffen','Шёлковые ткани','Tkaniny jedwabne','シルク生地','실크 원단','أقمشة حريرية'];
+Object.keys(rows).forEach((code,i)=>{
+ const cells=rows[code].split('|');
+ cells[10]=i===0?'Silk fabrics & accessories':fabricNames[i]+' · '+cells[29];
+ rows[code]=cells.concat(fabricNames[i]).join('|');
+});
 const keys=rows.en.split('|');
 const nodes=[];
 const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
