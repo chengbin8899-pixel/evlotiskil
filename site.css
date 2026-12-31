@@ -108,3 +108,18 @@ html[dir=rtl] .contact-rail{right:auto;left:4px}
 @media(min-width:811px){.nav{grid-template-columns:auto 1fr auto}}
 @media(max-width:810px){.nav-links{justify-content:center;gap:7px 12px}}
 @media(max-width:410px){html[lang=en] .nav-links{font-size:10px;gap:5px 8px}html[lang=en] .nav-links a{padding-block:5px}}
+
+.buyer-note{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:8%;padding-block:clamp(36px,5vw,78px);border-top:1px solid var(--line);align-items:start}
+.buyer-note h2{font:400 clamp(30px,3.1vw,48px)/1.1 var(--serif);letter-spacing:-.03em;margin:14px 0 24px;max-width:19ch}
+.buyer-note .textlink{display:inline-block;border-bottom:1px solid var(--gold);padding-bottom:5px}
+.buyer-tips h3{font:400 24px/1.25 var(--serif);margin:0 0 10px}
+.buyer-tips p{margin:0;line-height:1.75;color:var(--sub);max-width:67ch}
+.buyer-tips>div+div{border-top:1px solid var(--line);margin-top:23px;padding-top:23px}
+.finder{background:#efece4;padding:clamp(16px,2.4vw,32px);margin:18px 0 28px}
+.finder label{display:block;font:400 25px/1.24 var(--serif);margin-bottom:15px}
+.finder>div{display:flex}.finder input{flex:1;min-width:0;padding:13px;font:16px var(--sans);border:1px solid #bdb7ac;color:var(--ink);background:var(--white)}
+.finder button{cursor:pointer;background:var(--ink);color:white;padding:0 20px;border:0;font-weight:600}
+.finder ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));gap:10px;padding:0;margin:0}
+.finder p:empty{margin:0}.finder li a{display:flex;align-items:center;gap:13px;background:var(--white);padding:9px;height:100%;font-size:15px;text-decoration:none}
+.finder a:hover{outline:1px solid var(--gold)}.finder img{width:54px;height:54px;object-fit:cover}
+@media(max-width:730px){.buyer-note{grid-template-columns:1fr;gap:28px}.buyer-tips h3{font-size:22px}.finder button{padding:0 12px}}
